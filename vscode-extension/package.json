@@ -63,10 +63,10 @@
     "check": "npm run compile && npm run package"
   },
   "dependencies": {
-    "vscode-languageclient": "^10.1.0"
+    "vscode-languageclient": "^10.1.1"
   },
   "devDependencies": {
-    "@types/node": "^26.1.1",
+    "@types/node": "^26.6.2",
     "@types/vscode": "^1.125.0",
     "@vscode/vsce": "^4.0.0",
     "typescript": "^7.0.2"
